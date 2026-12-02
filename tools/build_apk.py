@@ -24,7 +24,7 @@ D8 = os.path.join(BUILD_TOOLS, "d8.bat")
 ZIPALIGN = os.path.join(BUILD_TOOLS, "zipalign.exe")
 APKSIGNER = os.path.join(BUILD_TOOLS, "apksigner.bat")
 
-VERSION = "1.0.92"
+VERSION = "1.0.93"
 
 # 正式签名（自签）：密钥放在 buildtools 目录，不随工程分发。
 # 口令不写进代码：优先读环境变量 SY_KS_PASS，其次读 keystore 同目录下的 pass.txt。
@@ -106,7 +106,7 @@ def main():
          "--java", gen,
          "--min-sdk-version", "21",
          "--target-sdk-version", "34",
-         "--version-code", "94",
+         "--version-code", "95",
          "--version-name", VERSION,
          res_zip])
 

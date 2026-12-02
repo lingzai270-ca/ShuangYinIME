@@ -1490,7 +1490,7 @@ public class SettingsActivity extends Activity {
         } catch (Exception e) {
             // 忽略，用兜底值
         }
-        return "1.0.92";
+        return "1.0.93";
     }
 
     /** 读安装包的 versionCode，读不到返回 0。 */
