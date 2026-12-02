@@ -1,0 +1,43 @@
+{
+  "pinyin": {
+    "entries_unique": 103997,
+    "rows_scanned": 103997,
+    "keys": 81018,
+    "abbr_keys": 35185,
+    "assoc_keys": 4559,
+    "bytes": 7428153,
+    "syllables": 410,
+    "per_file": {
+      "无注音词条解析": 0,
+      "词库_输入法.tsv": 103533,
+      "tghz2013": 464,
+      "tghz2013·升为常用": 0
+    },
+    "max_weight": 60000,
+    "categories": {
+      "高频": 10354,
+      "长尾": 21171,
+      "常用": 20706,
+      "低频": 25883,
+      "一般": 25883
+    }
+  },
+  "zhuyin": {
+    "entries_unique": 166158,
+    "keys": 105187,
+    "bytes": 6992910,
+    "per_file": {
+      "BPMFBase.txt": 25470,
+      "BPMFMappings.txt": 146183
+    }
+  },
+  "japanese": {
+    "entries_unique": 324611,
+    "keys": 221908,
+    "bytes": 13801715,
+    "rows_scanned": 1285526,
+    "files": 10,
+    "total_entries": 1081857,
+    "keep_ratio": 0.3
+  }
+}
